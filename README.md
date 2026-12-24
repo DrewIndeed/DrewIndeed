@@ -88,39 +88,40 @@
 <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/sel-head-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/sel-head-light.svg">
-    <img src="assets/sel-head-light.svg" width="100%" alt="Selected work index: project, notes, stack, year.">
+    <img align="left" src="assets/sel-head-light.svg" width="100%" alt="Selected work index: project, notes, stack, year.">
   </picture>
 <a href="https://andrewlenguyen-site.vercel.app/work/this-site">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/sel-01-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/sel-01-light.svg">
-    <img src="assets/sel-01-light.svg" width="100%" alt="01 — This site: fixed-scope offer, build receipt and 7-day process in one page. Next.js, Three.js. 2026.">
+    <img align="left" src="assets/sel-01-light.svg" width="100%" alt="01 — This site: fixed-scope offer, build receipt and 7-day process in one page. Next.js, Three.js. 2026.">
   </picture>
 </a><a href="https://vite-tripcy-closet-2023.vercel.app">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/sel-02-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/sel-02-light.svg">
-    <img src="assets/sel-02-light.svg" width="100%" alt="02 — Tripcy Closet: Vietnamese fashion studio landing page, 100/100 Lighthouse. Vite, TypeScript. 2023.">
+    <img align="left" src="assets/sel-02-light.svg" width="100%" alt="02 — Tripcy Closet: Vietnamese fashion studio landing page, 100/100 Lighthouse. Vite, TypeScript. 2023.">
   </picture>
 </a><a href="https://andrewlenguyen-site.vercel.app/resume#projects">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/sel-03-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/sel-03-light.svg">
-    <img src="assets/sel-03-light.svg" width="100%" alt="03 — LG × VALORANT Booking: led front-end on seat booking and the admin/CMS dashboard. Vite, TypeScript, Node.js. 2024.">
+    <img align="left" src="assets/sel-03-light.svg" width="100%" alt="03 — LG × VALORANT Booking: led front-end on seat booking and the admin/CMS dashboard. Vite, TypeScript, Node.js. 2024.">
   </picture>
 </a><a href="https://andrewlenguyen-site.vercel.app/work/relay">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/sel-04-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/sel-04-light.svg">
-    <img src="assets/sel-04-light.svg" width="100%" alt="04 — Relay: self-initiated AI support agent launch page and case study. Next.js, Tailwind CSS. 2026.">
+    <img align="left" src="assets/sel-04-light.svg" width="100%" alt="04 — Relay: self-initiated AI support agent launch page and case study. Next.js, Tailwind CSS. 2026.">
   </picture>
 </a><a href="https://github.com/DrewIndeed/vite-konva-booking-map-2023">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/sel-05-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/sel-05-light.svg">
-    <img src="assets/sel-05-light.svg" width="100%" alt="05 — Event booking map: open-source interactive sections, seats and live seat status. React, Konva, TypeScript. 2023.">
+    <img align="left" src="assets/sel-05-light.svg" width="100%" alt="05 — Event booking map: open-source interactive sections, seats and live seat status. React, Konva, TypeScript. 2023.">
   </picture>
 </a>
+<br clear="left">
 
 <br>
 
