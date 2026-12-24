@@ -8,7 +8,7 @@
 
 ### Seven days. Then I go hiking.
 
-I trek mountains for fun and ship production React for a living: 5+ years, five product teams, now senior front-end engineer at G.B.G in Vietnam (UTC+7). On the side I take a few fixed-scope launch pages for founders: one scope, one price, one revision, live in 5–7 days.
+I trek mountains for fun and build production web apps for a living: 5+ years across five product teams, now senior/lead full-stack software engineer at G.B.G in Vietnam (UTC+7). On the side I take a few fixed-scope launch pages for founders: one scope, one price, one revision, live in 5–7 days.
 
 **D1** Intake &nbsp;→&nbsp; **D2** Wireframe &nbsp;→&nbsp; **D3–5** Build &nbsp;→&nbsp; **D6** Revision &nbsp;→&nbsp; **D7** Live
 
@@ -28,47 +28,64 @@ Next.js · TypeScript · Tailwind CSS · AI SDK
 
 <br>
 
+#### Current work
+
+**[Gigsberg](https://www.gigsberg.com/)**: The live ticket marketplace I build at G.B.G: locales, seat maps and checkout, in production.<br>
+Senior/Lead full-stack · since Aug 2025 · Next.js 16 · React 19 · TypeScript · Tailwind 4 · SWR · next-intl
+
+- Owned technical SEO: canonicals, locale-aware redirects, and a custom 410 for retired events.
+- Migrated data fetching from RTK Query to SWR across auth, events, listings and orders.
+- Improved mobile Core Web Vitals: deferred third-party scripts, better INP, removed homepage layout shift.
+
+<br>
+
 #### Selected work
 
 **01 &nbsp; [This site](https://andrewlenguyen-site.vercel.app/work/this-site)**<br>
-Case study · Next.js<br>
+Case study · Next.js · 2026<br>
 The portfolio is the sample: the fixed-scope offer, the build receipt and the 7-day process, all in one page.
 
-**02 &nbsp; [LG × VALORANT Booking](https://andrewlenguyen-site.vercel.app/resume#projects)**<br>
+**02 &nbsp; [Tripcy Closet](https://vite-tripcy-closet-2023.vercel.app)**<br>
+Freelance · 2023 · Vite, TypeScript<br>
+A landing page for a Vietnamese clothing brand, with careful image processing and motion. It scored 100/100 on Lighthouse.
+
+**03 &nbsp; [LG × VALORANT Booking](https://andrewlenguyen-site.vercel.app/resume#projects)**<br>
 Freelance · 2024 · Vite, TypeScript, Node.js<br>
 Seat booking for LG × VALORANT gaming rooms. I led the front-end team on the player booking page and the whole admin dashboard, which also works as the CMS.
 
-**03 &nbsp; [Tripcy Closet](https://andrewlenguyen-site.vercel.app/resume#projects)**<br>
-Freelance · 2023 · Landing page<br>
-A landing page for a Vietnamese clothing brand, with careful image processing and motion. It scored 100/100 on Lighthouse.
-
 **04 &nbsp; [Relay](https://andrewlenguyen-site.vercel.app/work/relay)**<br>
-Self-initiated concept · Next.js<br>
+Self-initiated concept · Next.js · 2026<br>
 A landing page for an AI support agent: the brief, the constraints and every decision, written up as a case study.
 
 **05 &nbsp; [Event booking map](https://github.com/DrewIndeed/vite-konva-booking-map-2023)**<br>
-Open source · Konva<br>
+Open source · Konva · 2023<br>
 Sections, seats, and live seat status, drawn in Konva.
 
 <br>
 
-#### Five themes, one site
+#### Sixteen themes, one site
 
 <a href="https://andrewlenguyen-site.vercel.app">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/themes-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="assets/themes-light.png">
-    <img src="assets/themes-light.png" width="100%" alt="The site's five themes: Tide, Ember and Aurora (dark), Salt and Glacier (light). The 3D A and ribbon change material with each one.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/themes-dark.jpg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/themes-light.jpg">
+    <img src="assets/themes-light.jpg" width="100%" alt="The site's sixteen themes: eight dark (Tide, Ember, Aurora, Obsidian, Abyss, Jade Night, Bordeaux, Neon Noir) and eight light (Salt, Glacier, Paper, Sakura, Lagoon, Matcha, Lilac, Sandstone). The 3D A and ribbon change material with each one.">
   </picture>
 </a>
 
-Tide is home. Hit the shuffle button on the site for Ember, Aurora, Salt or Glacier: the whole page and the 3D scene change together.
+Tide is home. Open the theme dial, hit shuffle, or generate a palette from a seed: the whole page and the 3D scene change together.
 
 <br>
 
 #### Stack
 
-TypeScript, React, Next.js (App Router), TanStack Query, TanStack Virtual, GraphQL, Tailwind CSS, Vite and Vercel.
+**Languages** &nbsp; TypeScript, JavaScript, SQL<br>
+**Front-end** &nbsp; React 18/19, Next.js (App Router, Server Components), TanStack Query, SWR, Tailwind CSS<br>
+**Back-end &amp; APIs** &nbsp; Node.js, Express, NestJS, GraphQL, REST, Zod<br>
+**Data** &nbsp; Prisma, MongoDB, MySQL<br>
+**Quality &amp; delivery** &nbsp; Vitest, Playwright, GitHub Actions, Docker, Vercel
+
+I use AI-assisted engineering daily for refactoring, debugging and delivery.
 
 <br>
 
