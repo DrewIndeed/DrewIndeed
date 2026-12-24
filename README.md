@@ -26,6 +26,7 @@ For 5+ years I've built production web apps in TypeScript, React and Next.js, wi
 ### Things I've shipped
 
 - [**andrewlenguyen-site**](https://andrewlenguyen-site.vercel.app) — my portfolio, and the sample of how I work. A real-time Three.js *A* ribbon, sixteen themes you can shuffle, and the whole 7-day process on one page. [Case study](https://andrewlenguyen-site.vercel.app/work/this-site)
+- [**The Pavilion (3D preview)**](https://andrewlenguyen-site-git-redesign-r15-pavilion-drewindeed1.vercel.app/) — an alternate interactive 3D world experiment for my portfolio, built with WebGL and 17 switchable themes.
 - [**Tripcy Closet**](https://vite-tripcy-closet-2023.vercel.app) — a landing page for a Vietnamese clothing brand, with careful image work and motion. 100/100 on Lighthouse.
 - [**LG × VALORANT Booking**](https://andrewlenguyen-site.vercel.app/resume#projects) — I led the front end of the seat-booking page for players and the admin dashboard, which doubles as a CMS.
 - [**Relay**](https://andrewlenguyen-site.vercel.app/work/relay) — a launch page for an AI support agent, written up as a [case study](https://andrewlenguyen-site.vercel.app/work/relay) with the brief, the constraints and every decision.
@@ -54,4 +55,4 @@ Earlier: TIKI (TicketBox admin and SVG seat maps), Fetch Technology, WALA ICT, N
 
 *Launching something? Let's ship it in seven days.*
 
-[Portfolio](https://andrewlenguyen-site.vercel.app) · [Resume](https://andrewlenguyen-site.vercel.app/resume) · [LinkedIn](https://www.linkedin.com/in/truonganln) · [Contact](https://andrewlenguyen-site.vercel.app/#contact)
+[Portfolio](https://andrewlenguyen-site.vercel.app) · [3D Pavilion](https://andrewlenguyen-site-git-redesign-r15-pavilion-drewindeed1.vercel.app/) · [Resume](https://andrewlenguyen-site.vercel.app/resume) · [LinkedIn](https://www.linkedin.com/in/truonganln) · [Contact](https://andrewlenguyen-site.vercel.app/#contact)
