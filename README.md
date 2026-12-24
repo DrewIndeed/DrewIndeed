@@ -8,13 +8,15 @@
 
 <br>
 
-<a href="https://andrewlenguyen-site.vercel.app">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/scene-3d-dark.gif">
-    <source media="(prefers-color-scheme: light)" srcset="assets/scene-3d-light.gif">
-    <img src="assets/scene-3d-light.gif" width="100%" alt="The live 3D scene on andrewlenguyen-site: a real-time Three.js A and ribbon, slowly turning and following the pointer, in the Salt light theme and the Tide dark theme.">
-  </picture>
-</a>
+<p align="center">
+  <a href="https://andrewlenguyen-site.vercel.app">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/scene-3d-dark.gif">
+      <source media="(prefers-color-scheme: light)" srcset="assets/scene-3d-light.gif">
+      <img src="assets/scene-3d-light.gif" width="420" alt="The live 3D scene on andrewlenguyen-site: a real-time Three.js A and ribbon, slowly turning and following the pointer, in the Salt light theme and the Tide dark theme.">
+    </picture>
+  </a>
+</p>
 
 <p align="center">
   <sub>The 3D <em>A</em> and ribbon from my portfolio — real-time in Three.js, rendered live in the browser.</sub><br>
