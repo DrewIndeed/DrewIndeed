@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.webp">
-    <img src="assets/banner-light.webp" width="100%" alt="Andrew Le Nguyen — Senior / Lead Full-Stack Software Engineer, Vietnam. Seven days. Then I go hiking. Beside the name, the 3D A ribbon from his portfolio.">
+    <img src="assets/banner-light.webp" width="100%" alt="Andrew Le Nguyen — Senior Fullstack Engineer, Vietnam. Seven days. Then I go hiking. Beside the name, the 3D A ribbon from his portfolio.">
   </picture>
 </a>
 
@@ -14,7 +14,7 @@ For 5+ years I've built production web apps in TypeScript, React and Next.js, wi
 
 ### Now
 
-**At G.B.G**, I'm Senior / Lead Full-Stack on [Gigsberg](https://www.gigsberg.com/), a live ticket marketplace with locales, seat maps and checkout. My recent work there: technical SEO across locales (canonicals, locale-aware redirects, a custom 410 for retired events), moving data fetching from RTK Query to SWR, and improving mobile Core Web Vitals.
+**At G.B.G**, I'm a Senior Fullstack Engineer on [Gigsberg](https://www.gigsberg.com/), a live ticket marketplace with locales, seat maps and checkout. My recent work there: technical SEO across locales (canonicals, locale-aware redirects, a custom 410 for retired events), moving data fetching from RTK Query to SWR, and improving mobile Core Web Vitals.
 
 **On the side**, I'm building two small products:
 
